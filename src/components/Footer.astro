@@ -1,8 +1,9 @@
 ---
 import { title } from "../settings/settings.json";
+const base = import.meta.env.BASE_URL;
 ---
 <footer class="site-footer">
-  <a class="footer-mark" href="/" aria-label="Back to the top">CC<span>·</span></a>
+  <a class="footer-mark" href={base} aria-label="Back to the top">CC<span>·</span></a>
   <p>Notes from Carlos Moreira.</p>
   <p class="copyright">© {new Date().getFullYear()} {title}</p>
 </footer>

@@ -1,12 +1,7 @@
 ---
 const { href, class: className, ...props } = Astro.props;
-let isActive;
-
-if (href === "/") {
-	isActive = Astro.url.pathname === href;
-} else {
-	isActive = Astro.url.pathname.startsWith(href);
-}
+const normalizedHref = href.endsWith("/") ? href : `${href}/`;
+const isActive = Astro.url.pathname === normalizedHref || Astro.url.pathname.startsWith(normalizedHref);
 
 ---
 

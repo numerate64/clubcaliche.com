@@ -17,7 +17,7 @@ export const GET = () =>
 		site: import.meta.env.SITE,
 		items: posts.map((post) => {
 			return {
-				link: `/post/${post.data.slug}`,
+				link: `${import.meta.env.BASE_URL}post/${post.data.slug}/`,
 				title: post.data.title,
 				pubDate: post.data.added,
 				description: post.data.description,
@@ -27,5 +27,5 @@ export const GET = () =>
 				}</updated>`,
 			};
 		}),
-		stylesheet: "/rss-styles.xsl",
+		stylesheet: `${import.meta.env.BASE_URL}rss-styles.xsl`,
 	});

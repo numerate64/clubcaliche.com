@@ -5,8 +5,9 @@ import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import Post from "../components/Post.astro";
 import { title, subtitle } from "../settings/settings.json";
+const base = import.meta.env.BASE_URL;
 let posts = await getCollection("posts");
 posts = posts.sort((a, b) => new Date(b.data.updated || b.data.added).valueOf() - new Date(a.data.updated || a.data.added).valueOf());
 ---
 <!doctype html>
-<html lang="en"><BaseHead title={`Journal — ${title}`} description={subtitle} /><body><div class="site-shell"><Header /><main class="journal-page"><p class="eyebrow">THE ARCHIVE</p><h1 class="page-title">The journal.</h1><p class="journal-intro">A collection of notes, ideas, and things worth keeping.</p><ul class="posts-list">{posts.map(({data: {description, slug, title, tags, added: date}}) => <Post {description} {date} {slug} {title} {tags} />)}</ul><p class="rss-link"><a href="/rss.xml">Follow along via RSS <span aria-hidden="true">↗</span></a></p></main><Footer /></div></body></html>
+<html lang="en"><BaseHead title={`Journal — ${title}`} description={subtitle} /><body><div class="site-shell"><Header /><main class="journal-page"><p class="eyebrow">THE ARCHIVE</p><h1 class="page-title">The journal.</h1><p class="journal-intro">A collection of notes, ideas, and things worth keeping.</p><ul class="posts-list">{posts.map(({data: {description, slug, title, tags, added: date}}) => <Post {description} {date} {slug} {title} {tags} />)}</ul><p class="rss-link"><a href={`${base}rss.xml`}>Follow along via RSS <span aria-hidden="true">↗</span></a></p></main><Footer /></div></body></html>

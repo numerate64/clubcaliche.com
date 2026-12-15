@@ -19,7 +19,9 @@ tags:
 
 Run `npm install` once, then `npm run dev` to preview at `http://localhost:4321`. `npm run build` creates the static site in `dist/`.
 
-This site is a static GitHub Pages site. Posts are committed as Markdown; there is no hosted editor or visitor-submission service. The included GitHub Actions workflow builds and deploys on pushes to `main`.
+This site is a static GitHub Pages site at [numerate64.github.io/clubcaliche.com](https://numerate64.github.io/clubcaliche.com/). Posts are committed as Markdown; there is no hosted editor or visitor-submission service. The included GitHub Actions workflow builds and deploys on pushes to `main`.
+
+For the later custom-domain migration, set Astro's `site` to `https://clubcaliche.com`, change `base` to `/`, then configure the GitHub Pages custom domain and DNS after the old site is ready to move.
 
 ## Attribution
 

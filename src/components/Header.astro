@@ -1,15 +1,16 @@
 ---
 import HeaderLink from "./HeaderLink.astro";
 import { title, subtitle } from "../settings/settings.json";
+const base = import.meta.env.BASE_URL;
 ---
 <header class="site-header">
-  <a class="wordmark" href="/" aria-label="Club Caliche home">
+  <a class="wordmark" href={base} aria-label="Club Caliche home">
     <span class="wordmark-mark" aria-hidden="true">CC<span>·</span></span>
     <span class="wordmark-name">{title}</span>
   </a>
   <nav aria-label="Main navigation">
-    <HeaderLink href="/">Home</HeaderLink>
-    <HeaderLink href="/posts">Journal</HeaderLink>
-    <HeaderLink href="/about">About</HeaderLink>
+    <HeaderLink href={base}>Home</HeaderLink>
+    <HeaderLink href={`${base}posts/`}>Journal</HeaderLink>
+    <HeaderLink href={`${base}about/`}>About</HeaderLink>
   </nav>
 </header>
