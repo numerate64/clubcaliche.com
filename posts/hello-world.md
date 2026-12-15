@@ -1,11 +1,13 @@
 ---
-title: "Hello, world!"
-slug: hello-world
-description: This is an example blog post!
+title: "A note from the beginning"
+slug: a-note-from-the-beginning
+description: "A first marker for Club Caliche: a personal blog, just getting started."
 tags:
-  - personal
+  - notes
   - meta
-added: 2026-05-01T05:00:00.000Z
+added: 2026-12-15
 ---
 
-This is an example blog post!
+Every good notebook starts somewhere.
+
+This is the beginning of Club Caliche: a space for notes, ideas, and whatever turns out to be worth keeping. More soon.

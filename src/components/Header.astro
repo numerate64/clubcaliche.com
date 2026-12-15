@@ -1,24 +1,15 @@
 ---
 import HeaderLink from "./HeaderLink.astro";
-import { title, subtitle } from "../settings/settings.json"
-
+import { title, subtitle } from "../settings/settings.json";
 ---
-
-<header>
-	<div class="header-section">
-		<div class="header-frame">
-			<h1>{title}</h1>
-			<h2>{subtitle}</h2>
-		</div>
-	</div>
+<header class="site-header">
+  <a class="wordmark" href="/" aria-label="Club Caliche home">
+    <span class="wordmark-mark" aria-hidden="true">CC<span>·</span></span>
+    <span class="wordmark-name">{title}</span>
+  </a>
+  <nav aria-label="Main navigation">
+    <HeaderLink href="/">Home</HeaderLink>
+    <HeaderLink href="/posts">Journal</HeaderLink>
+    <HeaderLink href="/about">About</HeaderLink>
+  </nav>
 </header>
-<nav class="full">
-	<HeaderLink href="/">home</HeaderLink>
-	<HeaderLink href="/posts">posts</HeaderLink>
-	<HeaderLink href="https://cassidoo.co/newsletter">etc</HeaderLink>
-</nav>
-<style>
-	h2 {
-		margin: 0.5em 0;
-	}
-</style>

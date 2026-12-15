@@ -1,14 +1,8 @@
 ---
-const today = new Date();
+import { title } from "../settings/settings.json";
 ---
-
-<footer>
-	&copy; {today.getFullYear()} cassidoo. <a href="https://github.com/cassidoo/blahg">This blog is open source</a>! <3
+<footer class="site-footer">
+  <a class="footer-mark" href="/" aria-label="Back to the top">CC<span>·</span></a>
+  <p>Notes from Carlos Moreira.</p>
+  <p class="copyright">© {new Date().getFullYear()} {title}</p>
 </footer>
-<style>
-	footer {
-		padding: 25px;
-		text-align: center;
-		font-size: 0.8rem;
-	}
-</style>
